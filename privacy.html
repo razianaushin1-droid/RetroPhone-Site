@@ -26,7 +26,7 @@
 <main class="wrap doc">
   <p class="label">Legal</p>
   <h1>Privacy policy</h1>
-  <p class="dim">Effective: October 6, 2026 · Applies to the RetroPhone launcher and the RetroPhone Keys keyboard for Android (package <code>com.retrophone.launcher</code>).</p>
+  <p class="dim">Effective: November 19, 2026 · Applies to the RetroPhone launcher and the RetroPhone Keys keyboard for Android (package <code>com.retrophone.launcher</code>).</p>
 
   <div class="note">
     <strong>The short version.</strong> RetroPhone works on your phone. Your apps, notifications, messages, what you type, your searches and your game scores stay on your phone. We collect crash logs and play stats, tied to a random install ID, to improve the app, and you can switch that off in Settings → System → Privacy. We show no ads and sell nothing.
@@ -42,8 +42,9 @@
     <tr><th>What</th><th>Why</th></tr>
     <tr><td>List of installed apps</td><td>To show and launch your apps, draw their pixel icons and search them.</td></tr>
     <tr><td>Notifications (only if you grant notification access)</td><td>To show them in the retro notice panel. Never stored permanently, uploaded or analysed.</td></tr>
+    <tr><td>Camera (only when you open PIXEL CAM)</td><td>To show the live pixel viewfinder and take pixel photos. Frames are processed on your phone and never recorded, stored or uploaded. A photo is saved only where you choose: your gallery, a share you start, or the launcher's own wallpaper.</td></tr>
     <tr><td>Words you type in RetroPhone Keys</td><td>To learn word suggestions. Stored only on your phone. The keyboard never sends what you type anywhere.</td></tr>
-    <tr><td>Your settings and choices</td><td>Pinned apps, OS pack, clock, cartridge shelf, Dumb Mode apps, coin-op coins per day and coins spent today, game scores, your device name, level and badges.</td></tr>
+    <tr><td>Your settings and choices</td><td>Pinned apps, OS pack, clock, cartridge shelf, Dumb Mode apps, coin-op coins per day and coins spent today, game scores, your device name, level and badges, and your Plus status (free-trial start and end dates, which Plus offers you have already seen).</td></tr>
     <tr><td>Wi-Fi, Bluetooth and Do Not Disturb state; screen brightness</td><td>For the quick keys in the notice panel. Read or changed only when you tap them.</td></tr>
   </table>
   </div>
@@ -53,8 +54,9 @@
   <p>We use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>, services provided by Google, to understand which features are used and to fix crashes. This is on by default in release versions, and you can turn it off at any time in <strong>Settings → System → Privacy → Send crash logs + play stats</strong>. When it's off, nothing further is collected.</p>
   <p><strong>What is collected:</strong></p>
   <ul>
-    <li><strong>Feature events:</strong> setup steps completed, OS pack chosen, plans screen viewed, purchase started, games opened, levels and badges reached, secret codes found, fictional system events shown, and what you chose at the coin slot for social apps: insert, continue or walk away (never which app).</li>
-    <li><strong>Coarse app state:</strong> current OS pack, phone mode, Era Simulator year, subscription type and level.</li>
+    <li><strong>Feature events:</strong> setup steps completed, OS pack chosen, OS pack try-outs, "see all" lists opened, games opened, levels and badges reached, secret codes found, fictional system events shown, and what you chose at the coin slot for social apps: insert, continue or walk away (never which app).</li>
+    <li><strong>Plus and purchase events:</strong> when the Plus screen is opened and closed (which screen it was opened from and how many seconds it stayed open), which plan was tapped, free trial started and ended, purchase started, its result (bought, cancelled or the Google Play error code), the plan and price paid (amount and currency only), restore purchases results, and whether Google Play billing was available. Never your name, email, Google account or payment details.</li>
+    <li><strong>Coarse app state:</strong> current OS pack, phone mode, Era Simulator year, Plus status (none, trial, trial ended, 1-year pass or Lifetime) and level.</li>
     <li><strong>Crash logs:</strong> the technical details of a crash (stack trace, app version, device model, Android version, free memory and disk).</li>
     <li><strong>Information Firebase collects automatically:</strong> an app-instance ID (a random identifier for this installation), device model, Android version, app version, language, approximate country/region derived from your IP address, and session timing.</li>
   </ul>
@@ -62,20 +64,22 @@
   <p>Google processes this data on our behalf under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>. See also <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.</p>
 
   <h2>4. Purchases</h2>
-  <p>RetroPhone Plus subscriptions are sold and processed by <strong>Google Play</strong>. We never see your payment details. The app receives only the subscription status from Google Play (which plan, whether it's active) to unlock Plus. Google's handling of payment data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>RetroPhone Plus is sold as a <strong>1-year pass</strong> (an auto-renewing yearly subscription) or <strong>Lifetime</strong> (a one-time purchase). Both are sold and processed by <strong>Google Play</strong>. We never see your payment details, name, email or Google account. The app receives only what it needs from Google Play to unlock Plus: which product you own, whether it is active, and a purchase token that it confirms back to Google Play. Google's handling of payment data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p><strong>The 7-day free trial</strong> runs inside the app and starts automatically the first time you open it. It needs no card, no account and no Google Play sign-up, and nothing is ever charged when it ends. The start and end dates are stored only on your phone; whether a trial was started or ended may be counted in play stats (section 3) if they are switched on. Uninstalling the app removes them.</p>
 
   <h2>5. Permissions</h2>
   <div class="table-scroll">
   <table>
     <tr><th>Permission</th><th>Used for</th></tr>
     <tr><td>Internet</td><td>Crash logs and play stats, Google Play purchases.</td></tr>
+    <tr><td>Camera (optional, asked the first time you open PIXEL CAM)</td><td>The PIXEL CAM viewfinder and photos.</td></tr>
     <tr><td>Notification access (optional, you grant it)</td><td>Retro notice panel and music controls.</td></tr>
     <tr><td>Modify system settings (optional, you grant it)</td><td>Brightness quick key and setting a RetroPhone tone as your ringtone or notification sound.</td></tr>
     <tr><td>Do Not Disturb access, Wi-Fi state, Bluetooth</td><td>Notice-panel quick keys.</td></tr>
     <tr><td>Expand status bar</td><td>Optional: swipe down to open Android's own panel.</td></tr>
     <tr><td>Detect screen capture</td><td>Plays the screenshot sound while RetroPhone is on screen (Android 14+).</td></tr>
     <tr><td>Vibrate</td><td>Timer alerts and the test menu.</td></tr>
-    <tr><td>Billing</td><td>RetroPhone Plus subscriptions.</td></tr>
+    <tr><td>Billing</td><td>RetroPhone Plus purchases: the 1-year pass and Lifetime.</td></tr>
   </table>
   </div>
 
