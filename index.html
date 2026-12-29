@@ -4,216 +4,102 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RetroPhone — press start</title>
-  <meta name="description" content="RetroPhone is a retro pixel launcher for Android: 22 operating-system eras, game cartridges, tiny games, dot-matrix clocks and secret codes to find.">
+  <meta name="description" content="RetroPhone is a retro pixel launcher for Android: 28 gadget themes, 22 classic phones, a film camera, a retro music player, tiny games and secret codes to find.">
   <meta property="og:title" content="RetroPhone — press start">
-  <meta property="og:description" content="A retro pixel launcher for Android. 22 OS eras, game cartridges, tiny games — and secret codes.">
+  <meta property="og:description" content="A retro pixel launcher for Android. Gadget themes, classic phones, cartridges, tiny games and secret codes.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#a3ac8b">
+  <meta name="theme-color" content="#c04420">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23a3ac8b'/%3E%3Cpath fill='%231f2619' d='M2 1h4v1H2zM1 2h1v4H1zM6 2h1v4H6zM2 6h4v1H2zM3 3h1v1H3zM4 4h1v1H4z'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap top">
-  <a class="brand" href="./" aria-label="RetroPhone home">
-    <svg class="brand-mark" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect width="8" height="8" fill="var(--ink)"/><path fill="var(--bg)" d="M2 1h4v1H2zM2 2h1v1H2zM5 2h1v1H5zM2 3h4v1H2zM2 5h1v1H2zM4 5h1v1H4zM2 6h4v1H2z"/></svg>
-    RetroPhone
-  </a>
-  <nav aria-label="Main">
-    <a href="#features">Features</a>
-    <a href="#packs">OS packs</a>
-    <a href="#modes">Modes</a>
-    <a href="#pricing">Plans</a>
-    <a href="#faq">FAQ</a>
-  </nav>
+<div class="hero" id="hero">
+<header class="top">
+  <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect width="8" height="8" fill="var(--ink)"/><path fill="var(--bg)" d="M2 1h4v1H2zM2 2h1v1H2zM5 2h1v1H5zM2 3h4v1H2zM2 5h1v1H2zM4 5h1v1H4zM2 6h4v1H2z"/></svg> RetroPhone</a>
+  <nav aria-label="Main"><a href="#cartridges">Cartridges</a><a href="#phones">Classic phones</a><a href="#plans">Plans</a><a href="#faq">FAQ</a></nav>
 </header>
-
-<main class="wrap">
-  <div class="hero">
-    <div>
-      <p class="label">Android launcher · free to download</p>
-      <h1>Press start.</h1>
-      <p class="lede">Twenty-two eras, game cartridges on your home screen and old service codes that still work. RetroPhone turns your Android into the pixel handheld you grew up with.</p>
-      <div class="cta">
-        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.retrophone.launcher">Get it on Google Play</a>
-        <a class="btn" href="#features">Press start</a>
-      </div>
-      <p class="label">Try a pack on this page:</p>
-      <div class="packs" role="group" aria-label="Preview an OS pack">
-        <button class="chip" data-pack="lcd" aria-pressed="true">Retro OS</button>
-        <button class="chip" data-pack="brick">Brick OS</button>
-        <button class="chip" data-pack="amber">Amber Term</button>
-        <button class="chip" data-pack="neo">Neo 2045</button>
-        <button class="chip" data-pack="space">Deep Space</button>
-      </div>
-    </div>
-
-    <div class="phone" aria-label="RetroPhone home screen preview">
-      <div class="phone-top"><span></span><span></span><span></span></div>
-      <div class="screen">
-        <div class="clock" id="clock">12:00</div>
-        <div class="dateband" id="date">SAT OCTOBER 3</div>
-        <div class="icons" id="icons" aria-hidden="true"></div>
-      </div>
-      <div class="phone-keys" aria-hidden="true"><span></span><span></span><span></span></div>
+<main class="stage">
+  <div>
+    <h1><span>Turn your phone into <span id="it">a valve radio.</span></span></h1>
+    <p class="lede">RetroPhone is a home screen for Android with 28 gadgets, 22 classic phones and a shelf of cartridges to slot in. Your apps stay where they are.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.retrophone.launcher">Get it on Google Play</a>
+    <div class="pick">
+      <div class="pick-top"><span>Showing <b id="name">Retro-Radio</b>. Pick another:</span><button type="button" id="auto" aria-label="Pause the slideshow"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h4v14H3zM9 1h4v14H9z"/></svg></button></div>
+      <div class="rail" id="rail" role="group" aria-label="Choose a gadget"><button type="button" data-id="tvradio" data-name="Retro-Radio" data-it="a valve radio" data-bg="#c04420" data-fg="#ffffff" aria-pressed="true" aria-label="Retro-Radio"><img src="img/small/g_tvradio.webp" width="360" height="800" alt=""></button><button type="button" data-id="pocket" data-name="Pocket Color" data-it="a pocket handheld" data-bg="#3fb5a3" data-fg="#101613" aria-pressed="false" aria-label="Pocket Color"><img src="img/small/g_pocket.webp" width="360" height="800" alt=""></button><button type="button" data-id="sport" data-name="Sport Stereo" data-it="a sport stereo" data-bg="#f0b81c" data-fg="#1c1503" aria-pressed="false" aria-label="Sport Stereo"><img src="img/small/g_sport.webp" width="360" height="800" alt=""></button><button type="button" data-id="candy" data-name="Candy Desk" data-it="a candy-pink desk" data-bg="#f0b4be" data-fg="#3a1219" aria-pressed="false" aria-label="Candy Desk"><img src="img/small/g_candy.webp" width="360" height="800" alt=""></button><button type="button" data-id="tape" data-name="Tape C-90" data-it="a tape deck" data-bg="#8fe3c0" data-fg="#0c1a14" aria-pressed="false" aria-label="Tape C-90"><img src="img/small/g_tape.webp" width="360" height="800" alt=""></button><button type="button" data-id="desktop" data-name="Desktop" data-it="a 90s computer" data-bg="#1257b8" data-fg="#ffffff" aria-pressed="false" aria-label="Desktop"><img src="img/small/g_desktop.webp" width="360" height="800" alt=""></button><button type="button" data-id="walkie" data-name="Walkie TH-100" data-it="a walkie-talkie" data-bg="#e3d1a0" data-fg="#221a08" aria-pressed="false" aria-label="Walkie TH-100"><img src="img/small/g_walkie.webp" width="360" height="800" alt=""></button><button type="button" data-id="terminal" data-name="Terminal 84" data-it="a green-screen terminal" data-bg="#0e2a18" data-fg="#9cf7ae" aria-pressed="false" aria-label="Terminal 84"><img src="img/small/g_terminal.webp" width="360" height="800" alt=""></button><button type="button" data-id="clay" data-name="Soft Clay" data-it="a clay desk clock" data-bg="#c9c6be" data-fg="#1d1c19" aria-pressed="false" aria-label="Soft Clay"><img src="img/small/g_clay.webp" width="360" height="800" alt=""></button><button type="button" data-id="wheel" data-name="Wheel 80" data-it="a click-wheel player" data-bg="#2a6b57" data-fg="#ffffff" aria-pressed="false" aria-label="Wheel 80"><img src="img/small/g_wheel.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="notepad" data-name="Notepad" data-it="a paper notepad" data-bg="#f5e98f" data-fg="#1b2558" aria-pressed="false" aria-label="Notepad"><img src="img/small/g_notepad.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="field" data-name="Field Unit Mk II" data-it="a field radio" data-bg="#8c2f28" data-fg="#ffffff" aria-pressed="false" aria-label="Field Unit Mk II"><img src="img/small/g_field.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="sampler" data-name="RP-64 Sampler" data-it="a drum sampler" data-bg="#f26a21" data-fg="#1a0a02" aria-pressed="false" aria-label="RP-64 Sampler"><img src="img/small/g_sampler.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="disc" data-name="Disc 7" data-it="a disc player" data-bg="#22302b" data-fg="#f0f4f1" aria-pressed="false" aria-label="Disc 7"><img src="img/small/g_disc.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="eink" data-name="E-ink Reader" data-it="an e-ink reader" data-bg="#e8bc1a" data-fg="#1c1503" aria-pressed="false" aria-label="E-ink Reader"><img src="img/small/g_eink.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="star" data-name="Star 3000" data-it="a space-age watch" data-bg="#b5ba9e" data-fg="#1b1d14" aria-pressed="false" aria-label="Star 3000"><img src="img/small/g_star.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="film" data-name="Film 400" data-it="a box of film" data-bg="#2c6580" data-fg="#ffffff" aria-pressed="false" aria-label="Film 400"><img src="img/small/g_film.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="robo" data-name="Robo" data-it="a friendly robot" data-bg="#e8695c" data-fg="#220a07" aria-pressed="false" aria-label="Robo"><img src="img/small/g_robo.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="videotape" data-name="Videotape" data-it="a videotape" data-bg="#c4ae90" data-fg="#22190d" aria-pressed="false" aria-label="Videotape"><img src="img/small/g_videotape.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="console" data-name="Console" data-it="a starship console" data-bg="#8bd15a" data-fg="#0e1a07" aria-pressed="false" aria-label="Console"><img src="img/small/g_console.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="poster" data-name="Poster" data-it="a printed poster" data-bg="#cf3319" data-fg="#ffffff" aria-pressed="false" aria-label="Poster"><img src="img/small/g_poster.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="recorder" data-name="RP-3 Recorder" data-it="a voice recorder" data-bg="#cfc8b6" data-fg="#1f1c14" aria-pressed="false" aria-label="RP-3 Recorder"><img src="img/small/g_recorder.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="slider" data-name="Slider" data-it="a slider phone" data-bg="#0f5c52" data-fg="#ffffff" aria-pressed="false" aria-label="Slider"><img src="img/small/g_slider.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="mech" data-name="Mech" data-it="a mech cockpit" data-bg="#d9d0c4" data-fg="#211b14" aria-pressed="false" aria-label="Mech"><img src="img/small/g_mech.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="studio" data-name="Studio VU" data-it="a studio meter" data-bg="#4a4e52" data-fg="#ffffff" aria-pressed="false" aria-label="Studio VU"><img src="img/small/g_studio.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="rainbow" data-name="Rainbow" data-it="a striped dashboard" data-bg="#1f3a2e" data-fg="#f3ead0" aria-pressed="false" aria-label="Rainbow"><img src="img/small/g_rainbow.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="board" data-name="Mono Board" data-it="a wall of meters" data-bg="#bdbdbb" data-fg="#161616" aria-pressed="false" aria-label="Mono Board"><img src="img/small/g_board.webp" width="360" height="800" alt="" loading=lazy></button><button type="button" data-id="noir" data-name="Noir" data-it="a lakeside flip clock" data-bg="#3b4a4c" data-fg="#ffffff" aria-pressed="false" aria-label="Noir"><img src="img/small/g_noir.webp" width="360" height="800" alt="" loading=lazy></button></div>
     </div>
   </div>
+  <div class="ph"><div id="screen"><img src="img/big/g_tvradio.webp" width="720" height="1600" alt="RetroPhone home screen as a valve radio" fetchpriority="high"></div></div>
+</main>
+</div>
 
-  <section id="features">
-    <p class="label">What's inside</p>
-    <h2>A handheld in your pocket.</h2>
-    <div class="grid3" style="margin-top:26px">
-      <div class="frame feature">
-        <span class="tag">Shelf</span>
-        <h3>Cartridge shelf</h3>
-        <p>Swipe left for game cartridges: Mines, Password Crack, a daily challenge, a hi-score board and more. Slot in what you play, eject the rest. Plus cartridges add Brick Game 5-in-1 and Pixel Pet.</p>
-      </div>
-      <div class="frame feature">
-        <span class="tag">Home</span>
-        <h3>Dot-matrix home</h3>
-        <p>A big clock, a date band and the eight apps you actually use, drawn as pixel icons. Everything else is one swipe up.</p>
-      </div>
-      <div class="frame feature">
-        <span class="tag">Keys</span>
-        <h3>A matching keyboard</h3>
-        <p>RetroPhone Keys: chunky keycaps and word suggestions that learn on your phone, and only on your phone.</p>
-      </div>
-      <div class="frame feature">
-        <span class="tag">Sound</span>
-        <h3>Its own voice</h3>
-        <p>Key clicks, a startup chime and a ringtone you'll recognise across the room. All original, synthesised on the phone.</p>
-      </div>
-      <div class="frame feature">
-        <span class="tag">Play</span>
-        <h3>Tiny games</h3>
-        <p>Double-tap home for the Playground: Snake, Pong, Mines, Reaction and more. Ten seconds each, plus a daily challenge.</p>
-      </div>
-      <div class="frame feature">
-        <span class="tag">Grow</span>
-        <h3>A phone that levels up</h3>
-        <p>Your device gets a model number, badges and unlocks: new sounds, boot screens and icon styles. Earn XP by playing and finding secrets.</p>
-      </div>
-    </div>
-  </section>
+<section class="band music"><div class="in">
+  <div class="split"><h2>Eight ways to press play.</h2><p class="lede">Your own songs on eight retro players, with moving meters and an equalizer. Or use it as a remote for the music app you already have.</p></div>
+  <div class="players"><div class="ph"><div><img src="img/sunday-deck.jpg" width="640" height="1348" loading="lazy" alt="Music player drawn as a red record player"></div></div><div class="ph"><div><img src="img/clear-tape.jpg" width="640" height="1348" loading="lazy" alt="Music player drawn as a clear blue cassette"></div></div><div class="ph"><div><img src="img/night-train.jpg" width="640" height="1348" loading="lazy" alt="Music player drawn as a portable tape player"></div></div><div class="ph"><div><img src="img/pocket.jpg" width="640" height="1348" loading="lazy" alt="Music player drawn as a green pocket player"></div></div></div>
+</div></section>
 
-  <section id="packs">
-    <div class="grid2">
-      <div>
-        <p class="label">Operating system packs</p>
-        <h2>Twenty-two eras in your pocket.</h2>
-        <p>Each pack swaps the whole phone: icons, fonts, sounds, menus, the clock, the wallpaper, even the boot screen. Unlock your phone and it boots up, checks itself and says hello.</p>
-        <p class="dim">Curious about a Plus pack? Try any of them for 5 minutes, free, right from Settings.</p>
-        <div class="eras">
-          <span>Valve Radio 1952</span><span>Telegraph 1956</span><span>Phosphor 1982</span><span>Amber Term 1984</span>
-          <span>Communicator 87</span><span>VHS 1988</span><span>BIOS Blue 1994</span><span>Pager 97</span>
-          <span>Grape 98</span><span>Millennia 1999</span><span>Cyberphone 2003</span><span>Retro OS 2004</span>
-          <span>Keitai</span><span>Brick OS 2005</span><span>Gloss 2007</span><span>Root Shell 2009</span>
-          <span>Holo 2011</span><span>Arcade</span><span>Departures</span><span>Gov-Term</span>
-          <span>Neo 2045</span><span>Deep Space 2131</span>
-        </div>
-      </div>
-      <div class="terminal" aria-label="Unlock sequence example">
-        RETRO OS 1.0<br><br>
-        CPU ............ OK<br>
-        MEMORY 640K .... OK<br>
-        LCD 2-TONE ..... OK<br><br>
-        WELCOME BACK.<span class="blink">_</span>
-      </div>
-    </div>
-  </section>
+<section class="band sky" id="widgets"><div class="in">
+  <div class="split"><h2>Today, on old hardware.</h2><p class="lede">Your calendar and the weather in four styles, from a pocket LCD to a brass barometer. Mix them as you like. They shrink to fit, so your apps never move.</p></div>
+  <div class="players"><div class="ph"><div><img src="img/pocket-lcd.jpg" width="640" height="1348" loading="lazy" alt="Home screen with calendar and weather drawn as a pocket LCD"></div></div><div class="ph"><div><img src="img/diner-sign.jpg" width="640" height="1348" loading="lazy" alt="Home screen with calendar and weather as painted cream and red diner signs"></div></div><div class="ph"><div><img src="img/departures.jpg" width="640" height="1348" loading="lazy" alt="Home screen with calendar and weather on a split-flap station board"></div></div><div class="ph"><div><img src="img/hallway.jpg" width="640" height="1348" loading="lazy" alt="Home screen with a tear-off calendar and a brass barometer"></div></div></div>
+</div></section>
 
-  <section id="modes">
-    <p class="label">Retro modes</p>
-    <h2>Go full brick phone.</h2>
-    <div class="grid3" style="margin-top:26px">
-      <div class="frame">
-        <h3>Dumb Mode</h3>
-        <p>PHONE · MESSAGES · MUSIC · MAP · CAMERA. That's it. The rest of your phone is still there, behind a swipe and a three-second hold.</p>
-      </div>
-      <div class="frame">
-        <h3>Coin-op social apps</h3>
-        <p>Social apps turn into arcade machines: <em>INSERT COIN</em>. A few coins a day, one per play. Out of credits, it's <em>GAME OVER</em>, unless you hold <em>CONTINUE?</em></p>
-      </div>
-      <div class="frame">
-        <h3>Era Simulator</h3>
-        <p>Live in 2004, 2009 or 2014 for a while, or try 2026: today, redrawn as a clean modern LCD.</p>
-      </div>
-    </div>
-  </section>
+<section class="band film"><div class="in row">
+  <div class="ph"><div><img src="img/film.jpg" width="640" height="1348" loading="lazy" alt="Film camera with a red shutter button"><div class="scene"><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6d9fb5"/><stop offset="1" stop-color="#f7d9a4"/></linearGradient></defs><path fill="url(#s0)" d="M0 0h300v260H0z"/><circle cx="196" cy="168" r="34" fill="#fff3cf"/><path fill="#7a7f93" d="M0 214c40-34 62-60 92-54 26 5 40 40 74 38 40-2 58-52 90-46 18 3 30 16 44 26v86H0z"/><path fill="#5d8796" d="M0 250h300v150H0z"/><path fill="#fff3cf" opacity=".55" d="M166 262h60v5h-60zM150 280h84v5h-84zM174 300h48v5h-48zM158 322h66v6h-66z"/><path fill="#1d2c2b" d="M0 244c36-14 70-8 104 6 20 8 34 14 30 24-8 20-60 20-86 46-20 20-30 50-48 80zM63 252v-26H36l18-28H42l16-27H49l18-38 18 38h-9l16 27H80l18 28H71v26z"/><path fill="none" stroke="#fff" stroke-width="2" d="M18 36V18h18M264 18h18v18M282 364v18h-18M36 382H18v-18"/><circle cx="150" cy="200" r="13" fill="none" stroke="#fff" stroke-width="1.6"/></svg></div></div></div>
+  <div><h2>24 shots. No&nbsp;peeking.</h2><p class="lede">Load one of five films, shoot the roll, wind it on and develop it. You see your photos when they're done, not before. Your first roll is free.</p><ul class="strip" aria-label="A strip of five illustrated photos"><li><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8a86a"/><stop offset="1" stop-color="#fbe3ae"/></linearGradient></defs><path fill="url(#s1)" d="M0 0h300v260H0z"/><circle cx="196" cy="168" r="34" fill="#fff6d8"/><path fill="#b06a4c" d="M0 214c40-34 62-60 92-54 26 5 40 40 74 38 40-2 58-52 90-46 18 3 30 16 44 26v86H0z"/><path fill="#c98a5a" d="M0 250h300v150H0z"/><path fill="#fff6d8" opacity=".55" d="M166 262h60v5h-60zM150 280h84v5h-84zM174 300h48v5h-48zM158 322h66v6h-66z"/><path fill="#4a2418" d="M0 244c36-14 70-8 104 6 20 8 34 14 30 24-8 20-60 20-86 46-20 20-30 50-48 80zM63 252v-26H36l18-28H42l16-27H49l18-38 18 38h-9l16 27H80l18 28H71v26z"/></svg></li><li><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5a9aa8"/><stop offset="1" stop-color="#d9e6c8"/></linearGradient></defs><path fill="url(#s2)" d="M0 0h300v260H0z"/><circle cx="196" cy="168" r="34" fill="#fdfbe4"/><path fill="#5f8a7c" d="M0 214c40-34 62-60 92-54 26 5 40 40 74 38 40-2 58-52 90-46 18 3 30 16 44 26v86H0z"/><path fill="#4a8791" d="M0 250h300v150H0z"/><path fill="#fdfbe4" opacity=".55" d="M166 262h60v5h-60zM150 280h84v5h-84zM174 300h48v5h-48zM158 322h66v6h-66z"/><path fill="#163530" d="M0 244c36-14 70-8 104 6 20 8 34 14 30 24-8 20-60 20-86 46-20 20-30 50-48 80zM63 252v-26H36l18-28H42l16-27H49l18-38 18 38h-9l16 27H80l18 28H71v26z"/></svg></li><li><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#777"/><stop offset="1" stop-color="#dcdcdc"/></linearGradient></defs><path fill="url(#s3)" d="M0 0h300v260H0z"/><circle cx="196" cy="168" r="34" fill="#fff"/><path fill="#8a8a8a" d="M0 214c40-34 62-60 92-54 26 5 40 40 74 38 40-2 58-52 90-46 18 3 30 16 44 26v86H0z"/><path fill="#9a9a9a" d="M0 250h300v150H0z"/><path fill="#fff" opacity=".55" d="M166 262h60v5h-60zM150 280h84v5h-84zM174 300h48v5h-48zM158 322h66v6h-66z"/><path fill="#1a1a1a" d="M0 244c36-14 70-8 104 6 20 8 34 14 30 24-8 20-60 20-86 46-20 20-30 50-48 80zM63 252v-26H36l18-28H42l16-27H49l18-38 18 38h-9l16 27H80l18 28H71v26z"/></svg></li><li><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3a2b66"/><stop offset="1" stop-color="#e2718a"/></linearGradient></defs><path fill="url(#s4)" d="M0 0h300v260H0z"/><circle cx="196" cy="168" r="34" fill="#ffd9a8"/><path fill="#5a3a72" d="M0 214c40-34 62-60 92-54 26 5 40 40 74 38 40-2 58-52 90-46 18 3 30 16 44 26v86H0z"/><path fill="#6b4a86" d="M0 250h300v150H0z"/><path fill="#ffd9a8" opacity=".55" d="M166 262h60v5h-60zM150 280h84v5h-84zM174 300h48v5h-48zM158 322h66v6h-66z"/><path fill="#140c2c" d="M0 244c36-14 70-8 104 6 20 8 34 14 30 24-8 20-60 20-86 46-20 20-30 50-48 80zM63 252v-26H36l18-28H42l16-27H49l18-38 18 38h-9l16 27H80l18 28H71v26z"/></svg></li><li><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s5" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c9d8d6"/><stop offset="1" stop-color="#f4eadb"/></linearGradient></defs><path fill="url(#s5)" d="M0 0h300v260H0z"/><circle cx="196" cy="168" r="34" fill="#fffdf4"/><path fill="#a9b9b0" d="M0 214c40-34 62-60 92-54 26 5 40 40 74 38 40-2 58-52 90-46 18 3 30 16 44 26v86H0z"/><path fill="#b4c8c6" d="M0 250h300v150H0z"/><path fill="#fffdf4" opacity=".55" d="M166 262h60v5h-60zM150 280h84v5h-84zM174 300h48v5h-48zM158 322h66v6h-66z"/><path fill="#5b6f68" d="M0 244c36-14 70-8 104 6 20 8 34 14 30 24-8 20-60 20-86 46-20 20-30 50-48 80zM63 252v-26H36l18-28H42l16-27H49l18-38 18 38h-9l16 27H80l18 28H71v26z"/></svg></li></ul></div>
+</div></section>
 
-  <section id="secrets">
-    <div class="grid2">
-      <div>
-        <p class="label">Classified</p>
-        <h2>It has secrets.</h2>
-        <p>Old phones had service codes. RetroPhone has more. Some show you things. Some change everything. We're not going to tell you which.</p>
-        <p class="dim">Hint: start in the app search. Then think about years.</p>
-      </div>
-      <div class="frame" style="text-align:center">
-        <p class="label">Enter code</p>
-        <p style="font-family:var(--text);font-size:56px;margin:6px 0">*#____#</p>
-        <p class="small dim">(Yes, this page knows a couple too.)</p>
-      </div>
-    </div>
-  </section>
+<section class="band" id="cartridges"><div class="in">
+  <div class="split"><h2>Slot in a cartridge.</h2><p class="lede">Swipe left from Home for your shelf. Slot in what you use, eject the rest.</p></div>
+  <div class="trio">
+    <figure style="background:#c9512d;color:#1d0a03"><figcaption><h3>Radio</h3><p>Internet stations on a glowing dial, with presets and a sleep timer.</p></figcaption><div class="ph"><div><img src="img/radio.jpg" width="640" height="1348" loading="lazy" alt="Orange radio with a blue screen and a tuning dial"></div></div></figure>
+    <figure style="background:#9da182;color:#191b11"><figcaption><h3>Rotary phone</h3><p>Turn the dial, then your phone app opens with the number ready.</p></figcaption><div class="ph"><div><img src="img/rotary.jpg" width="640" height="1348" loading="lazy" alt="Black rotary telephone"></div></div></figure>
+    <figure style="background:#d9c08e;color:#241905"><figcaption><h3>SCI CALC</h3><p>A two-line desk calculator with a power switch.</p></figcaption><div class="ph"><div><img src="img/scicalc.jpg" width="640" height="1348" loading="lazy" alt="Beige and brown scientific calculator"></div></div></figure>
+  </div>
+  <ul class="more"><li><b>Retro TV</b>Your own videos, with static between channels.</li><li><b>Printer</b>A dot-matrix page about your day.</li><li><b>Floppy disks</b>Photos and a letter, as a gift or time capsule.</li><li><b>Retro fax style</b>Fax-style pages to share or print.</li><li><b>Pocket dictionary</b>75,000 English words, offline.</li><li><b>PIXEL CAM and PIXEL PAINT</b>Take or draw chunky pictures.</li><li><b>Brick Game 5-in-1</b>Blocks, race and more, with real buttons.</li><li><b>Pixel Pet</b>Feed it, play with it, keep it happy.</li><li><b>Free games</b>Mines, Password Crack, Reaction and a daily challenge.</li></ul>
+</div></section>
 
-  <section id="pricing">
-    <p class="label">Plans</p>
-    <h2>Free to play. Insert Plus for more.</h2>
-    <div class="grid3" style="margin-top:26px">
-      <div class="frame">
-        <h3>Free</h3>
-        <p class="price">Forever</p>
-        <p class="dim small">nothing to pay</p>
-        <ul class="ticks">
-          <li>Home, app list and notices</li>
-          <li>Retro OS pack</li>
-          <li>The cartridge shelf and its free cartridges</li>
-          <li>Dumb Mode and coin-op social apps</li>
-          <li>Playground games and levels</li>
-          <li>The play log: where your time went</li>
-          <li>Try any Plus pack for 5 minutes</li>
-          <li>Every secret code</li>
-        </ul>
-      </div>
-      <div class="frame">
-        <h3>Plus · 1-year pass</h3>
-        <p class="price">Yearly</p>
-        <p class="dim small">renews each year · try it free for 3 days, no card</p>
-        <ul class="ticks">
-          <li>21 more operating system packs and 26 home skins</li>
-          <li>Retro keyboard: colours, suggestions, stickers</li>
-          <li>Focus, calendar, tasks, notes and reminders</li>
-          <li>Pixel camera, wallpapers and lock screens</li>
-          <li>Floppy disks: gifts and time capsules</li>
-          <li>Plus cartridges: Radio, Rotary phone, Retro TV, Printer, Retro fax style, SCI CALC, Pocket dictionary, Brick Game 5-in-1, Pixel Pet, Mixer</li>
-          <li>Pack editor: make and share your own OS</li>
-          <li>Era Simulator: 2004 · 2009 · 2014 · 2026</li>
-          <li>Supports an indie developer</li>
-        </ul>
-      </div>
-      <div class="frame best">
-        <span class="flag">Best value</span>
-        <h3>Plus · Lifetime</h3>
-        <p class="price">Once</p>
-        <p class="dim small">pay once · keep it forever</p>
-        <ul class="ticks">
-          <li>Everything in Plus</li>
-          <li>No subscription</li>
-        </ul>
-      </div>
-    </div>
-    <p class="small dim" style="margin-top:18px">Prices can change, so check Google Play for the latest price in your country. The 3-day free trial runs in the app with no card and simply ends. The yearly pass renews automatically until cancelled in Google Play; Lifetime is a one-time purchase.</p>
-  </section>
+<section class="band wall" id="phones"><div class="in">
+  <div class="split"><h2>Twenty-two classic phones.</h2><p class="lede">Each one swaps the icons, fonts, sounds, menus, clock and wallpaper, even the boot screen. Try any gadget or classic phone for 5 minutes, free.</p></div>
+  <ul><li><img src="img/phones/c_lcd.webp" width="600" height="360" loading="lazy" alt="Retro OS home screen"><span>Retro OS <i>2004 · free</i></span></li><li><img src="img/phones/c_radio1952.webp" width="600" height="360" loading="lazy" alt="Valve Radio home screen"><span>Valve Radio <i>1952</i></span></li><li><img src="img/phones/c_telegram1956.webp" width="600" height="360" loading="lazy" alt="Telegraph home screen"><span>Telegraph <i>1956</i></span></li><li><img src="img/phones/c_crt_green.webp" width="600" height="360" loading="lazy" alt="Phosphor home screen"><span>Phosphor <i>1982</i></span></li><li><img src="img/phones/c_amber.webp" width="600" height="360" loading="lazy" alt="Amber Term home screen"><span>Amber Term <i>1984</i></span></li><li><img src="img/phones/c_comm1987.webp" width="600" height="360" loading="lazy" alt="Communicator home screen"><span>Communicator <i>1987</i></span></li><li><img src="img/phones/c_vhs1988.webp" width="600" height="360" loading="lazy" alt="VHS home screen"><span>VHS <i>1988</i></span></li><li><img src="img/phones/c_bios1994.webp" width="600" height="360" loading="lazy" alt="BIOS Blue home screen"><span>BIOS Blue <i>1994</i></span></li><li><img src="img/phones/c_pager1997.webp" width="600" height="360" loading="lazy" alt="Pager home screen"><span>Pager <i>1997</i></span></li><li><img src="img/phones/c_grape1998.webp" width="600" height="360" loading="lazy" alt="Grape home screen"><span>Grape <i>1998</i></span></li><li><img src="img/phones/c_future1999.webp" width="600" height="360" loading="lazy" alt="Millennia home screen"><span>Millennia <i>1999</i></span></li><li><img src="img/phones/c_cyber2003.webp" width="600" height="360" loading="lazy" alt="Cyberphone home screen"><span>Cyberphone <i>2003</i></span></li><li><img src="img/phones/c_keitai.webp" width="600" height="360" loading="lazy" alt="Keitai home screen"><span>Keitai <i>2004</i></span></li><li><img src="img/phones/c_brick2005.webp" width="600" height="360" loading="lazy" alt="Brick OS home screen"><span>Brick OS <i>2005</i></span></li><li><img src="img/phones/c_gloss2007.webp" width="600" height="360" loading="lazy" alt="Gloss home screen"><span>Gloss <i>2007</i></span></li><li><img src="img/phones/c_hacker2009.webp" width="600" height="360" loading="lazy" alt="Root Shell home screen"><span>Root Shell <i>2009</i></span></li><li><img src="img/phones/c_holo2011.webp" width="600" height="360" loading="lazy" alt="Holo home screen"><span>Holo <i>2011</i></span></li><li><img src="img/phones/c_arcade.webp" width="600" height="360" loading="lazy" alt="Arcade home screen"><span>Arcade <i>insert coin</i></span></li><li><img src="img/phones/c_airport.webp" width="600" height="360" loading="lazy" alt="Departures home screen"><span>Departures <i>gate 12</i></span></li><li><img src="img/phones/c_gov.webp" width="600" height="360" loading="lazy" alt="Gov-Term home screen"><span>Gov-Term <i>restricted</i></span></li><li><img src="img/phones/c_future2045.webp" width="600" height="360" loading="lazy" alt="Neo home screen"><span>Neo <i>2045</i></span></li><li><img src="img/phones/c_spacecraft.webp" width="600" height="360" loading="lazy" alt="Deep Space home screen"><span>Deep Space <i>2131</i></span></li></ul>
+</div></section>
 
-  <section id="faq">
-    <p class="label">FAQ</p>
-    <h2>Questions</h2>
+<section class="band dumb"><div class="in">
+  <ul aria-label="Dumb Mode home screen"><li>Phone</li><li>Messages</li><li>Music</li><li>Map</li><li>Camera</li></ul>
+  <div><h2>Go full brick phone.</h2><p class="lede">Dumb Mode leaves the time and five words. The rest of your phone is still there, behind a three-second hold.</p>
+  <dl><dt>Coin-op social apps</dt><dd>Insert a coin to open one. Out of coins, it's GAME OVER, unless you hold CONTINUE?</dd><dt>Era Simulator</dt><dd>Live in 2004, 2009 or 2014 for a while, or try 2026 redrawn as a clean LCD.</dd></dl></div>
+</div></section>
+
+<section class="band bits"><div class="in"><h2>The little things.</h2><dl><div><dt>Buttons that click</dt><dd>Keys sink, knobs turn in notches, and each gadget has its own click and buzz.</dd></div><div><dt>A matching keyboard</dt><dd>Chunky keycaps, and word suggestions that learn on your phone and stay there.</dd></div><div><dt>Tiny games</dt><dd>Double-tap Home for Snake, Pong, Mines, Reaction and more.</dd></div><div><dt>A phone that levels up</dt><dd>Earn XP by playing and finding secrets. Unlock sounds, boot screens and icon styles.</dd></div><div><dt>Your way around</dt><dd>Rename apps, choose what each swipe does and set the background tone.</dd></div><div><dt>19 languages</dt><dd>Pick one in Settings, whatever language your phone uses.</dd></div></dl></div></section>
+
+<section class="band secret"><div class="in">
+  <div><h2>It has secrets.</h2><p class="lede">Old phones had service codes. RetroPhone has more. Some show you things. Some change everything. We're not going to tell you which.</p><p class="dim">This page knows a couple too. Hint: think about years.</p></div>
+  <div class="pad"><output id="lcd" aria-live="polite">*#____#</output><div class="keys" id="keys"><button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button><button type="button">6</button><button type="button">7</button><button type="button">8</button><button type="button">9</button><button type="button">*</button><button type="button">0</button><button type="button">#</button></div></div>
+</div></section>
+
+<section class="band" id="plans"><div class="in">
+  <h2>Free to play. Plus for more.</h2>
+  <div class="plans">
+    <div class="plan"><h3>Free</h3><p>Forever. No ads, no account.</p><ul><li>Three themes: Retro OS, Soft Clay and Notepad</li><li>The shelf and its free cartridges</li><li>Music player with two designs</li><li>Your first film roll: 24 photos</li><li>App names, gestures, button sounds, language</li><li>Dumb Mode and coin-op social apps</li><li>Playground games, levels and the play log</li><li>5-minute tries of gadgets and classic phones</li><li>Every secret code</li></ul></div>
+    <div class="plan plus"><h3>Plus</h3><p>Everything in Free, and:</p><ul><li>26 more gadgets and 21 more classic phones</li><li>Film camera and pixel camera</li><li>Six more music player designs</li><li>Radio, Rotary phone, Retro TV, Printer, Retro fax style, SCI CALC, Pocket dictionary, Brick Game, Pixel Pet and Mixer</li><li>Floppy disk gifts and time capsules</li><li>Calendar and weather widgets in four styles</li><li>Focus, tasks, notes and reminders</li><li>Retro keyboard colours, suggestions and stickers</li><li>Wallpapers and lock screens</li><li>Era Simulator, and a pack editor to make your own look</li></ul>
+    <div class="pay"><div><b>Lifetime</b>Pay once and keep it. No subscription.</div><div><b>1-year pass</b>Renews each year until you cancel.</div></div></div>
+  </div>
+  <p class="small dim">All of Plus is free for the first 3 days, with no card, and the trial simply ends. See Google Play for the price in your country. The yearly pass renews automatically until cancelled in Google Play; Lifetime is a one-time purchase.</p>
+</div></section>
+
+<section class="band faq" id="faq" style="padding-top:0"><div class="in"><h2>Questions</h2><div>
     <details>
       <summary>Does RetroPhone read my notifications or messages?</summary>
       <p>Only if you allow notification access, and only to show them in the retro panel and control music. They stay on your phone. They are never uploaded, logged or analysed.</p>
+    </details>
+    <details>
+      <summary>Does the music player work with my streaming app?</summary>
+      <p>Yes, as a remote control. Allow notification access and it shows the song your music app is playing, with play, pause, skip and volume. The equalizer, shuffle and playlists work with your own songs. RetroPhone doesn't include or stream any music itself, and you still need your music app.</p>
+    </details>
+    <details>
+      <summary>Does the weather widget track my location?</summary>
+      <p>No. You pick a town from a list in the app, and RetroPhone never asks where your phone is. Only the town's rough position goes to the weather service, MET Norway. Your calendar events stay on your phone.</p>
     </details>
     <details>
       <summary>Does the keyboard send what I type anywhere?</summary>
@@ -221,98 +107,73 @@
     </details>
     <details>
       <summary>What data do you collect?</summary>
-      <p>Crash logs and play stats, tied to a random install ID, so we can fix bugs and see which packs and games get played. Never your apps, notifications, searches or what you type. You can switch it off in Settings → System → Privacy. Read the <a href="privacy.html">privacy policy</a>.</p>
+      <p>Crash logs and play stats, tied to a random install ID, so we can fix bugs and see which packs and games get played. Never your apps, notifications, searches or what you type. You can switch it off in Settings → Privacy &amp; data. Read the <a href="privacy.html">privacy policy</a>.</p>
     </details>
     <details>
       <summary>Can I go back to my old launcher?</summary>
-      <p>Any time. Settings → System → Change home app, or pick another launcher in Android's settings. Uninstalling RetroPhone removes everything it stored on your phone. To delete anonymous statistics too, use the <a href="delete-data.html">data deletion form</a>.</p>
+      <p>Any time. Settings → Home app, or pick another launcher in Android's settings. Uninstalling RetroPhone removes everything it stored on your phone. To delete anonymous statistics too, use the <a href="delete-data.html">data deletion form</a>.</p>
     </details>
     <details>
       <summary>How does the free trial work?</summary>
-      <p>It starts by itself the first time you open RetroPhone: all of Plus for 3 days, with no card and no Google Play sign-up. A day before it ends, RetroPhone sends one notification to tell you. When the 3 days are up, Plus simply switches off: you are never charged and there is nothing to cancel. Any Plus pack you were using goes back to Retro OS. One trial per install.</p>
+      <p>It starts by itself the first time you open RetroPhone: all of Plus for 3 days, with no card and no Google Play sign-up. A day before it ends, RetroPhone sends one notification to tell you. When the 3 days are up, Plus simply switches off: you are never charged and there is nothing to cancel. Any Plus theme you were using goes back to a free one. One trial per install.</p>
     </details>
     <details>
       <summary>What's the difference between the 1-year pass and Lifetime?</summary>
-      <p>Both unlock exactly the same Plus. The 1-year pass is a subscription that renews each year until you cancel it. Lifetime is a single payment: no subscription, and Plus stays yours for good. Both are restored on a new phone with the same Google account (Settings → Plus → Restore purchases).</p>
+      <p>Both unlock exactly the same Plus. The 1-year pass is a subscription that renews each year until you cancel it. Lifetime is a single payment: no subscription, and Plus stays yours for good. Both are restored on a new phone with the same Google account (Settings → RetroPhone Plus → Plans → Restore purchases).</p>
     </details>
     <details>
       <summary>How do I cancel Plus?</summary>
       <p>The free trial needs no cancelling; it just ends. For the 1-year pass, go to Google Play: Profile → Payments &amp; subscriptions → Subscriptions → RetroPhone Plus. You keep Plus until the end of the year you paid for. Lifetime is a one-time purchase, so there is nothing to cancel.</p>
     </details>
-  </section>
-</main>
+  </div></div></section>
 
-<footer>
-  <div class="wrap row">
-    <div>
-      <a href="privacy.html">Privacy policy</a>
-      <a href="terms.html">Terms of service</a>
-      <a href="delete-data.html">Delete my data</a>
-      <a href="mailto:lunarsprintapps@gmail.com">Contact</a>
-    </div>
-    <p class="small dim">© <span id="year">2026</span> RetroPhone by LunarSprint. All fictional devices are fictional.</p>
-  </div>
-</footer>
+<footer><div class="row"><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="delete-data.html">Delete my data</a><a href="mailto:lunarsprintapps@gmail.com">Contact</a></div><p class="small dim">© <span id="year">2026</span> RetroPhone by LunarSprint. All fictional devices are fictional. Weather data: MET Norway, CC BY 4.0. Towns: GeoNames, CC BY 4.0.</p></div></footer>
 
 <script>
-  // OS packs: the same palettes as the app.
-  const PACKS = {
-    lcd:   { bg: "#a3ac8b", ink: "#1f2619", dim: "#5f684f", shadow: "#7f886a", accent: "#4b5e8e", body: "#23281e", onBody: "#c9d1b0" },
-    brick: { bg: "#8fb8a2", ink: "#0f2a20", dim: "#3f6a58", shadow: "#6e9988", accent: "#1f4e79", body: "#1b2a24", onBody: "#b9d6c7" },
-    amber: { bg: "#15100a", ink: "#ffb347", dim: "#b07a35", shadow: "#4a3212", accent: "#ffd98a", body: "#2a2116", onBody: "#ffb347" },
-    neo:   { bg: "#14092a", ink: "#ff6ec7", dim: "#a865b8", shadow: "#2a1240", accent: "#4df3ff", body: "#2a1747", onBody: "#ff6ec7" },
-    space: { bg: "#02060b", ink: "#8ef5e3", dim: "#4a9c94", shadow: "#071a1d", accent: "#ff8a3d", body: "#0d1f24", onBody: "#8ef5e3" },
-    elite: { bg: "#050505", ink: "#00ffc8", dim: "#16a084", shadow: "#0a1f1a", accent: "#ff2e88", body: "#111", onBody: "#00ffc8" },
-    y2k:   { bg: "#0e7c7b", ink: "#f4f1e8", dim: "#a9dad6", shadow: "#07504f", accent: "#ffd447", body: "#c8c3b4", onBody: "#1b1b1b" },
-  };
-  function applyPack(id) {
-    const p = PACKS[id]; if (!p) return;
-    const r = document.documentElement.style;
-    r.setProperty("--bg", p.bg); r.setProperty("--ink", p.ink); r.setProperty("--dim", p.dim);
-    r.setProperty("--shadow", p.shadow); r.setProperty("--accent", p.accent);
-    r.setProperty("--body", p.body); r.setProperty("--on-body", p.onBody);
-    document.querySelector('meta[name="theme-color"]').content = p.bg;
-    document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.pack === id)));
+{
+  const $ = id => document.getElementById(id), hero = $("hero"), rail = $("rail"), btns = [...rail.children];
+  const PLAY = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1l11 7-11 7z"/></svg>', PAUSE = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h4v14H3zM9 1h4v14H9z"/></svg>';
+  let at = 0, ask = 0, running = false, timer = 0, seen = true;
+
+  // Shows a gadget once its picture is ready: colour, headline and phone change together.
+  async function show(i, follow) {
+    const b = btns[i], mine = ++ask, img = new Image(720, 1600);
+    img.src = "img/big/g_" + b.dataset.id + ".webp"; img.alt = "RetroPhone home screen as " + b.dataset.it;
+    try { await img.decode(); } catch { return; }
+    if (mine !== ask) return;
+    at = i; img.className = "in-new";
+    const box = $("screen"); while (box.children.length > 1) box.firstChild.remove(); box.append(img);
+    hero.style.setProperty("--bg", b.dataset.bg); hero.style.setProperty("--fg", b.dataset.fg);
+    document.querySelector('meta[name="theme-color"]').content = b.dataset.bg;
+    $("it").textContent = b.dataset.it + "."; $("name").textContent = b.dataset.name;
+    btns.forEach((x, n) => x.setAttribute("aria-pressed", n === i));
+    if (follow) rail.scrollTo({ left: b.offsetLeft - rail.offsetLeft - 80, behavior: "smooth" });
   }
-  document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => applyPack(c.dataset.pack)));
-
-  // Pixel icons: phone, messages, camera, calendar, map, music, games, settings (8x8).
-  const GLYPHS = [
-    ["11000000","11100000","01100000","00110000","00011000","00001110","00000111","00000011"],
-    ["11111111","10000001","10101011","10000001","11111111","00110000","01100000","00000000"],
-    ["00011000","11111111","10000001","10011001","10100101","10011001","10000001","11111111"],
-    ["01000010","11111111","10000001","10110101","10000001","10101101","10000001","11111111"],
-    ["00111100","01100110","01011010","01100110","00111100","00011000","00011000","00010000"],
-    ["00011111","00010001","00010001","00010001","01110001","11110111","01100111","00000110"],
-    ["00011000","00011000","11111111","11011011","11111111","01100110","01000010","00000000"],
-    ["01011010","11111111","01100110","11000011","11000011","01100110","11111111","01011010"],
-  ];
-  document.getElementById("icons").innerHTML = GLYPHS.map(rows => {
-    let r = "";
-    rows.forEach((row, y) => [...row].forEach((b, x) => { if (b === "1") r += `<rect x="${x}" y="${y}" width="1" height="1"/>`; }));
-    return `<svg viewBox="0 0 8 8" shape-rendering="crispEdges">${r}</svg>`;
-  }).join("");
-
-  // Live clock + date band.
-  const DAYS = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
-  const MONTHS = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST","SEPTEMBER","OCTOBER","NOVEMBER","DECEMBER"];
-  function tick() {
-    const d = new Date();
-    document.getElementById("clock").textContent = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
-    document.getElementById("date").textContent = `${DAYS[d.getDay()]} ${MONTHS[d.getMonth()]} ${d.getDate()}`;
+  function auto(on) {
+    running = on; clearInterval(timer);
+    if (on) timer = setInterval(() => { if (seen && !document.hidden) show((at + 1) % btns.length, true); }, 3800);
+    $("auto").innerHTML = on ? PAUSE : PLAY; $("auto").setAttribute("aria-label", on ? "Pause the slideshow" : "Play the slideshow");
   }
-  tick(); setInterval(tick, 10000);
-  document.getElementById("year").textContent = new Date().getFullYear();
+  rail.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { auto(false); show(btns.indexOf(b)); } });
+  rail.addEventListener("pointerdown", () => auto(false));
+  $("auto").addEventListener("click", () => auto(!running));
+  const watch = new IntersectionObserver(e => seen = e[0].isIntersecting); watch.observe(hero);
+  auto(!matchMedia("(prefers-reduced-motion: reduce)").matches);
 
-  // A couple of codes work here too. Type them anywhere on the page.
+  // Service codes, on the keypad or the keyboard.
+  const CODES = { "*#1337#": ["elite", "ACCESS GRANTED"], "*#1999#": ["y2k", "HAPPY NEW YEAR"], "*#0#": ["", "BACK TO NORMAL"] };
   let typed = "";
-  document.addEventListener("keydown", e => {
-    if (e.target.closest("input, textarea")) return;
-    typed = (typed + e.key).slice(-10);
-    if (typed.endsWith("*#1337#")) applyPack("elite");
-    if (typed.endsWith("*#1999#")) applyPack("y2k");
-    if (typed.endsWith("*#0#")) applyPack("lcd");
-  });
+  function press(k) {
+    if (k === "*") typed = "";
+    typed = (typed + k).slice(-12); $("lcd").textContent = typed;
+    const hit = CODES[typed];
+    if (hit) { document.documentElement.dataset.secret = hit[0]; $("lcd").textContent = hit[1]; typed = ""; }
+    else if (k === "#" && typed.length > 2) { $("lcd").textContent = "UNKNOWN CODE"; typed = ""; }
+  }
+  $("keys").addEventListener("click", e => { const b = e.target.closest("button"); if (b) press(b.textContent); });
+  document.addEventListener("keydown", e => { if (/^[0-9*#]$/.test(e.key) && !e.metaKey && !e.ctrlKey) press(e.key); });
+  $("year").textContent = new Date().getFullYear();
+}
 </script>
 </body>
 </html>

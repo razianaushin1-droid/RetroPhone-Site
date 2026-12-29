@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Delete My Data — RetroPhone</title>
   <meta name="description" content="Request deletion of data collected by the RetroPhone launcher.">
-  <meta name="theme-color" content="#a3ac8b">
+  <meta name="theme-color" content="#dcddd8">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap top">
+<header class="top">
   <a class="brand" href="./">
     <svg class="brand-mark" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect width="8" height="8" fill="var(--ink)"/><path fill="var(--bg)" d="M2 1h4v1H2zM2 2h1v1H2zM5 2h1v1H5zM2 3h4v1H2zM2 5h1v1H2zM4 5h1v1H4zM2 6h4v1H2z"/></svg>
     RetroPhone
@@ -23,24 +23,25 @@
   </nav>
 </header>
 
-<main class="wrap doc">
+<main class="doc">
   <p class="label">RetroPhone · com.retrophone.launcher</p>
   <h1>Delete my data</h1>
   <p>RetroPhone keeps almost everything on your phone. This page explains how to delete it, and lets you ask us to delete the little we collect. You don't need to have the app installed to make a request.</p>
 
   <h2>1. Data on your phone</h2>
-  <p>Your settings, pinned apps, tasks, notes, reminders, keyboard suggestions, game scores, level and badges, your Plus free-trial dates, radio presets, floppy disks, play log counts and the other cartridges' saved choices are stored on your device and never sent to us. To delete them:</p>
+  <p>Your settings, pinned apps, tasks, notes, reminders, keyboard suggestions, game scores, level and badges, your Plus free-trial dates, your widgets and weather town, radio presets, floppy disks, play log counts and the other cartridges' saved choices are stored on your device and never sent to us. To delete them:</p>
   <ul>
     <li>Android <strong>Settings → Apps → RetroPhone → Storage → Clear storage</strong>, or</li>
     <li>uninstall RetroPhone.</li>
   </ul>
+  <p>Calendar events belong to your phone's calendar: RetroPhone only shows them, so deleting its data leaves them as they are. If you used the weather widget, your town's rough position went to the weather service, MET Norway, and never to us (see the <a href="privacy.html">privacy policy</a>).</p>
   <p>We can't see or delete this data for you, because it never reaches us. If Android backup is on, a copy of your settings, tasks, notes and reminders may also be in your Google account; you can manage or delete it in Google's backup settings.</p>
 
   <h2>2. Data we collect</h2>
   <p>Crash logs and play stats (Firebase Crashlytics and Analytics), linked to a random ID for your installation, not to your name or Google account. Without the ID we have no way to find your data, so please include it:</p>
   <ol>
     <li>Open RetroPhone and swipe right to <strong>Settings</strong>.</li>
-    <li>Open the <strong>System</strong> tab and scroll to <strong>Privacy</strong>.</li>
+    <li>Scroll to the <strong>RetroPhone</strong> group and open <strong>Privacy &amp; data</strong>.</li>
     <li>Tap <strong>Copy ID (for data deletion)</strong> and paste it below.</li>
   </ol>
   <p class="dim">Already uninstalled? Send the request anyway. Play stats are deleted automatically after 2 months and crash logs after 90 days, and we'll delete any emails we hold from you.</p>
@@ -53,7 +54,7 @@
         <input type="email" name="email" id="email" required autocomplete="email" placeholder="you@example.com">
       </label>
       <label>
-        <span>Analytics ID (from Settings → System → Privacy)</span>
+        <span>Analytics ID (from Settings → Privacy &amp; data)</span>
         <input type="text" name="analytics_id" id="analytics_id" autocomplete="off" spellcheck="false" placeholder="e.g. 3f9c2b7a51d04e8f9a1c6b2d7e0f4a13">
       </label>
       <fieldset>
@@ -86,7 +87,7 @@
 </main>
 
 <footer>
-  <div class="wrap row">
+  <div class="row">
     <div>
       <a href="./">Home</a>
       <a href="privacy.html">Privacy policy</a>
